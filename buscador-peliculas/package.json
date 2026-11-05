@@ -1,0 +1,24 @@
+{
+  "name": "buscador-peliculas",
+  "version": "1.0.0",
+  "description": "Asistente que consulta sample_mflix en MongoDB Atlas con lenguaje natural, usando Ollama.",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "embeddings": "node generar-embeddings.js",
+    "indice": "node crear-indice.js",
+    "interpretacion": "node probar-interpretacion.js",
+    "banco": "node probar-banco.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.9",
+    "express": "^5.3.0",
+    "mongodb": "^7.8.0",
+    "ollama": "^0.6.4"
+  }
+}
